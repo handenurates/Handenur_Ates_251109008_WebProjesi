@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKKK | Ana Sayfa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"> 
+      
+
+</head>
+<body class="h-ana-sayfa-gövde">
+    <ul>
+       
+        <li> <a href="/" ><i class="fa-solid fa-house"></i>Ana Sayfa</a></li>
+        <li>
+            <a href="/hakkimizda"><i class="fa-solid fa-book"></i>Hakkımızda</a>
+            <div class="h-menu">
+          <ul>
+           <li><a href="/hakkimizda#h-hakkimizda">Hakkımızda</a></li>
+            <li><a href="/hakkimizda#h-tarih">Tarih</a></li>
+          </ul>
+          </div>
+        </li>
+        
+        <li><a href="/iletisim"><i class="fa-solid fa-headset"></i>İletişim</a></li>
+   <li> <a href="/urunlistesi"><i class="fa-solid fa-book-open"></i>Kitap Listesi</a></li>
+   <% if (kullanici) { %>
+        <li><a href="/logout">Çıkış Yap (<%= kullanici.isim %>)</a></li>
+    <% } else { %>
+        
+        <li><a href="/kayitol">Kayıt Ol/Giriş Yap</a></li>
+    <% } %>
+</ul>
+
+        <img src="görseller/background.png" class="h-ana-sayfa-resim">
+    <span></span><h1 class="h-resim-yazı">“Bilim kurgu, insanlığın olası geleceklerini anlatır.”</h1></span>
+    <span></span><h2 class="h-resim-yazı1">— ISAAC ASIMOV</h2></span>
+
+
+<div class="h-ana-sayfa-baslıklar">
+    <div class="h-kutucuklar">
+
+        <div class="h-kutu">
+            <div class="h-haber-resim">
+                <img src="görseller/poe-ve-lovecraft.jpg " class ="h-resim-boyut">
+            </div>
+            <div class="h-haber-icerik">
+                <a  class="h-haber-baslik">
+                    EN SEVİLEN BİLİM KURGU KİTAPLARI
+                </a>
+                <p>Nefes – Ted Chiang, Görünmez Adam – H.G. Wells, Fahrenheit 451 – Ray Bradbury, Kübra – Afşin Kum, Su Adamı – Aleksandr Belyaev, Biz – Yevgeni Zamyatin, Zaman Makinesi – H. G. Wells ve Zaman Yolcusu Kreta – Gülşah Özdemir Koryürek  bilim kurgu alanınada en beğenilen kitaplara örnek olarak verilebilir. </p>
+            </div>
+        </div>
+
+        <div class="h-kutu">
+            <div class="h-haber-resim">
+                <img src="görseller/bilim-kurgu-y.jpg" class ="h-resim-boyut">
+            </div>
+            <div class="h-haber-icerik">
+                <a  class="h-haber-baslik">
+                    BİLİM-KURGU DÜNYASININ YAZARLARI
+                </a>
+                <p>Geleceği en iyi öngören bilim-kurgu yazarlarına örnek verecek olursak Robert A. Heinlein (1907-1988), Ray Bradbury (1920-2012), Philip K. Dick (1928-1982), E.E. "Doktor" Smith (1890-1965), Jack Williamson (1908-2006), Harlan Ellison (1934-Günümüz), Frank Herbert (1920-1986),Frederik Pohl (1919-2013) örnek olarak verilebilir.</p>
+            </div>
+        </div>
+
+        <div class="h-kutu">
+            <div class="h-haber-resim">
+                <img src="görseller/forrest.jpg" class ="h-resim-boyut">
+            </div>
+            <div class="h-haber-icerik">
+                <a  class="h-haber-baslik">
+                    FORREST J. ACKERMAN
+                </a>
+                <p>Forrest James Ackerman, Amerikalı bilimkurgu yazarı, editör, aktör ve kolleksiyoncu. Arşivinde 50.000'ni kitap olmak üzere toplam 300.000 adetlik koleksiyon parçası bulunan Ackerman Bay Bilimkurgu adıyla da bilinir. Öldüğünde cenazesi yakılarak külleri Forest Lawn Anıt Mezarlığı bölümünde muhafaza altına alınmıştır. </p>
+                
+            </div>
+        </div>
+
+        <div class="h-kutu">
+            <div class="h-haber-resim">
+                <img src="görseller/indir (1).jpg" class ="h-resim-boyut"alt="">
+            </div>
+            <div class="h-haber-icerik">
+                <a class="h-haber-baslik">
+                    NOBEL ÖDÜLLÜ YAZARLAR
+                </a>
+                <p>Rudyard Kipling (1907), Romain Rolland (1915), George Bernard Shaw (1925), Sinclair Lewis (1930), Hermann Hesse (1946), Harry Martinson (1974), William Golding (1983), Jose Saramago (1998) Bilim-kurgu alanında nobel ödülü almış olan yazarlardır.</p>
+            </div>
+        </div>
+
+        <div class="h-kutu">
+            <div class="h-haber-resim">
+                <img src="görseller/9panoe.jpg" class ="h-resim-boyut"alt="">
+            </div>
+            <div class="h-haber-icerik">
+                <a class="h-haber-baslik">
+                    HUGO VE NEBULA
+                </a>
+                <p>Hugo Ödülleri, Dünya Bilimkurgu Kongresi'nde (Worldcon) bilimkurgu hayranları tarafından oylanır; Amerika Bilimkurgu ve Fantastik Yazarları Birliği (SFWA) tarafından verilen Nebula Ödülleri ise 1966'da verilmeye başlanmış ve ortak kazananların ilk kez bu yıl ödül alması mümkün olmuştur.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+<br><br><br>
+<h1 class="h-video-baslık">
+    Bilim kurgu yazarı Isaac Asimov'un hayatını öğrenmek için aşağıdaki videoyu izleyebilirsiniz.
+</h1>
+<div class="h-video">
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/s5ouCDLZNYs?si=eqKCcUAyXB_48MZM" 
+title="YouTube video player"
+ frameborder="0" 
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+ 
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Paneli</title>
+    <link rel="stylesheet" href="/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">       
+</head>
+<body class="h-iletisim-sayfasi"  >
+    <ul>
+        <li><a href="/admin">ADMİN PANELİ</a></li>
+   <% if (kullanici) { %>
+        <li><a href="/logout">Çıkış Yap (<%= kullanici.isim %>)</a></li>
+    <% } else { %>
+        
+        <li><a href="/kayitol">Kayıt Ol/Giriş Yap</a></li>
+    <% } %>
+</ul>
+    
+    
+    <div class="h-admin-icerik">
+        <h2>Yeni Kitap Ekle</h2>
+        <form action="/api/251109008/kitap-ekle" method="POST" class="h-admin-form-ekle">
+            <input type="text" name="kitap_adi" placeholder="Kitap Adı" required>
+            <input type="text" name="yazar" placeholder="Yazar">
+            <input type="number" name="yayin_tarihi" placeholder="Yayın Yılı">
+            <input type="number" name="sayfa_sayisi" placeholder="Sayfa">
+            <input type="text" name="fiyat" placeholder="Fiyat">
+            <input type="text" name="link" placeholder="Link">
+            <button type="submit" class="h-btn-ekle">Ekle</button>
+        </form>
+
+        <h2>Kitap Listesi</h2>
+        <table class="h-admin-tablo">
+            <thead>
+                <tr>
+                    <th>Adı</th><th>Yazar</th><th>Yıl</th><th>Sayfa</th><th>Fiyat</th><th>İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% if (kitaplar && kitaplar.length > 0) { %>
+                    <% kitaplar.forEach(kitap => { %>
+                    <tr>
+                        <form action="/api/251109008/kitap-guncelle/<%= kitap.id %>" method="POST">
+                            <td><input type="text" name="kitap_adi" value="<%= kitap.kitap_adi %>"></td>
+                            <td><input type="text" name="yazar" value="<%= kitap.yazar %>"></td>
+                            <td><input type="number" name="yayin_tarihi" value="<%= kitap.yayin_tarihi %>"></td>
+                            <td><input type="number" name="sayfa_sayisi" value="<%= kitap.sayfa_sayisi %>"></td>
+                            <td><input type="text" name="fiyat" value="<%= kitap.fiyat %>"></td>
+                            <td>
+                                <button type="submit" class="h-btn-guncelle">Güncelle</button>
+                        </form>
+                                <form action="/api/251109008/kitap-sil/<%= kitap.id %>" method="POST" style="display:inline;">
+                                    <button type="submit" class="h-btn-sil">Sil</button>
+                                </form>
+                            </td>
+                    </tr>
+                    <% }) %>
+                <% } else { %>
+                    <tr><td colspan="6">Henüz kitap eklenmemiş.</td></tr>
+                <% } %>
+            </tbody>
+        </table>
+    
+    <h2>Gelen Mesajlar</h2>
+<table class="h-admin-tablo">
+    <thead>
+        <tr>
+            <th>Gönderen (Kayıtlı İsim)</th>
+            <th>Konu</th>
+            <th>Mesaj</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% mesajlar.forEach(mesaj => { %> 
+        <tr>
+            <td><%= mesaj.gonderen_isim ? mesaj.gonderen_isim : mesaj.isim %></td> <!-- Hocam burada mesaj gönderen kişi kayıtlıysa kullanıcı ismini gösteriyorum. -->
+            <td><%= mesaj.konu %></td>
+            <td><%= mesaj.mesaj %></td>
+        </tr>
+        <% }) %>
+    </tbody>
+</table></div>
+</body>
+</html>

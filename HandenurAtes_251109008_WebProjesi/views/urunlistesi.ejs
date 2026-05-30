@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKKK | Ürün Listesi</title>
+    <link rel="stylesheet" href="/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body class="h-ana-sayfa-gövde">
+   <ul>
+       
+        <li> <a href="/" ><i class="fa-solid fa-house"></i>Ana Sayfa</a></li>
+        <li>
+            <a href="/hakkimizda"><i class="fa-solid fa-book"></i>Hakkımızda</a>
+            <div class="h-menu">
+          <ul>
+           <li><a href="/hakkimizda#h-hakkimizda">Hakkımızda</a></li>
+            <li><a href="/hakkimizda#h-tarih">Tarih</a></li>
+          </ul>
+          </div>
+        </li>
+        
+        <li><a href="/iletisim"><i class="fa-solid fa-headset"></i>İletişim</a></li>
+   <li> <a href="/urunlistesi"><i class="fa-solid fa-book-open"></i>Kitap Listesi</a></li>
+<% if (kullanici) { %>
+        <li><a href="/logout">Çıkış Yap (<%= kullanici.isim %>)</a></li>
+    <% } else { %>
+       
+        <li><a href="/kayitol">Kayıt Ol/Giriş Yap</a></li>
+    <% } %></ul>
+   
+   
+    <table class="h-tablo" id="h-kitap-tablosu">
+<thead>
+  <caption>KİTAP LİSTESİ</caption>
+  <tr>
+    <th>Kitap Adı</th>
+    <th>Yazar</th>
+    <th>Yayın Tarihi</th>
+    <th>Sayfa sayısı</th>
+    <th>Liste Fiyatı</th>
+  </tr>
+  </thead>
+<tbody>
+    <% kitaplar.forEach(function(kitap) { %> <!-- Hocam burada veritabanından çektiğim kitapları tek tek gezip tabloya ekliyorum. -->
+        <tr>
+            <td><a href="<%= kitap.link %>" target="_blank"><%= kitap.kitap_adi %></a></td> 
+            <td><%= kitap.yazar %></td>
+            <td><%= kitap.yayin_tarihi %></td>
+            <td><%= kitap.sayfa_sayisi %></td>
+            <td><%= kitap.fiyat %></td>
+        </tr>
+    <% }); %>
+</tbody>
+
+
+
+
+
+</table>
+    
+</body>
+</html>

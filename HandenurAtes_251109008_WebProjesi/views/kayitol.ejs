@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş Yap / Kayıt Ol</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">  
+</head>
+<body class="h-iletisim-sayfasi">
+    <ul>
+       
+        <li> <a href="/" ><i class="fa-solid fa-house"></i>Ana Sayfa</a></li>
+        <li>
+            <a href="/hakkimizda"><i class="fa-solid fa-book"></i>Hakkımızda</a>
+            <div class="h-menu">
+          <ul>
+           <li><a href="/hakkimizda#h-hakkimizda">Hakkımızda</a></li>
+            <li><a href="/hakkimizda#h-tarih">Tarih</a></li>
+          </ul>
+          </div>
+        </li>
+        
+        <li><a href="/iletisim"><i class="fa-solid fa-headset"></i>İletişim</a></li>
+   <li> <a href="/urunlistesi"><i class="fa-solid fa-book-open"></i>Kitap Listesi</a></li>
+
+<% if (kullanici) { %>
+        <li><a href="/logout">Çıkış Yap (<%= kullanici.isim %>)</a></li>
+    <% } else { %>
+        <li><a href="/kayitol">Kayıt Ol/Giriş Yap</a></li>
+    <% } %></ul>
+    <div class="h-ana-kapsayici">
+    
+    <div class="h-form-alani">
+        <h2>Giriş Yap</h2>
+        <form action="/giris" method="POST" class="h-giris-formu">  <!-- Hocam burada giriş formunu oluşturuyorum. -->
+            <input type="email" name="email" placeholder="Email Adresiniz" required>
+            <input type="password" name="sifre" placeholder="Şifreniz" required>
+            <button type="submit" class="h-buton">Giriş Yap</button>
+        </form>
+    </div>
+
+    <div class="h-form-alani">
+        <h2>Kayıt Ol</h2>
+        <form action="/kayit-ol" method="POST" class="h-kayit-formu"> <!-- Hocam burda kayıt formunu olusturuyorum. -->
+            <input type="text" name="isim" placeholder="Adınız Soyadınız" required>
+            <input type="email" name="email" placeholder="Email Adresiniz" required>
+            <input type="password" name="sifre" placeholder="Şifreniz" required>
+            <button type="submit" class="h-buton">Hesap Oluştur</button>
+        </form>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,572 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    
+    list-style-type: none;
+    background-color: #191970;
+    color: black;
+    margin: 0;
+    padding: 0;
+    font-size: large;
+    text-align: right;
+}
+
+ul li{
+    display: inline-block;  
+    position: relative;
+}
+
+ul li a{
+     
+    color: aliceblue;
+    text-decoration: none; /* Hocam etiketlerin altındaki çizgiyi kaldırmak için text decoration none kullandım*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;  /*Yazının genişliğini ayarlamak için kullandım. */
+    padding: 20px;
+    justify-content: center;
+    display: inline-block;
+    
+}
+
+ul li:hover .h-menu{
+    display: block;  /*Hocam üstüne gelince açılması için display block olarak kullandım.*/
+    
+}
+i{
+    padding-right: 5px;
+    margin-right: 10px;
+    color: aliceblue;
+}
+
+.h-menu{
+    display: none;
+    position: absolute; 
+    margin: 0;
+    padding-left: 0;
+    z-index: 99;
+    
+}
+
+.h-menu ul{
+position: absolute;
+padding: 0;
+margin: 0;
+background-color: #2e2eaa;
+width: 182px;
+}
+
+.h-menu ul li{
+    display: block;
+    margin: 0px ;
+    padding: 12px;
+    
+
+}
+.h-menu ul li:hover{
+        background-color: rgb(207, 189, 235); /*Animasyonun rengini ayarlamak için background color verdim.*/
+    transition: 0.5s;/*Etiketin üzerine gelince açılma animasyonu eklemesi için. */
+}
+
+.h-menu ul li a{
+    padding: 2px 20px;
+    display: inline-block;
+}
+
+
+form{
+    font-size: large;
+    margin-right: 50px;
+}
+
+
+label{
+    font-weight: bold;
+}
+  
+.h-ana-sayfa-resim{
+    background-color: #191970;
+    z-index: -1;
+    position: absolute;
+    filter: brightness(0.9);
+    height: 650px;
+    width: 1485px;
+}
+
+.h-resim-yazı {
+    position: relative;  /*Hocam Z-index çalışsın diye relative kullandım. */
+    z-index: 1;       
+    font-size: 65px;           
+    color: #ffffff;
+    margin-top: 130px;
+    word-spacing: 5px;    /* Hocam kelimeler arası boşluğu arttırmak için word-spacing kullandım*/
+    padding-top: 100px;
+    top: 50%;                    
+    transform: translateY(-50%); 
+    font-style: italic;
+    text-shadow:
+    0 0 2px #000,
+    0 0 4px #000,
+    0 0 6px #000;
+    
+}
+
+.h-resim-yazı1{
+    position: relative;
+    z-index: 1;
+    font-size: 45px;
+    color: #ffffff;
+    transform: translateY(-50%); 
+    top: 50%;
+    padding-left: 38px;
+    font-style: italic;
+    text-shadow:
+    0 0 2px #000,
+    0 0 4px #000,
+    0 0 6px #000;
+}
+
+
+.h-iletisim-gövde{
+     background: rgba(48, 170, 215, 0.15);
+    color: #ffffff;
+    text-shadow: #000000 0 0 2px,
+    #000000 0 0 2px,
+    #000000 0 0 2px;
+    margin-right: 30px;
+    padding-left: 50px;
+    position: absolute;
+    width: 500px;
+    margin-left: 450px;
+    padding-bottom: 25px;
+    z-index: 1;
+    margin-bottom: 50px;
+    top: 50%;                    
+    transform: translateY(-50%);
+    margin-top: 70px;
+    border-radius: 10px;
+    
+}
+.h-ana-sayfa-gövde{
+  margin: 0;
+  padding: 0;
+  background-image: url( "görseller/img-3210.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;  /*Hocam arka planı sabitlemek için fixed kullandım.*/
+  background: linear-gradient();
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+.h-iletisim-sayfasi{
+    margin: 0;
+    padding: 0;
+    background-image: url( "görseller/img-3210.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+
+input[type="submit"] {
+  padding: 14px 36px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: #00bcd4;
+  color: white;
+  cursor: pointer;  /* Farenin butonun üzerine geldiğinde el simgesi olması için pointer kullandım.*/
+  transition: 0.3s;  /* Hoverla yumuşak geçiş yapmak için transitionu 0.3 saniyeye ayarladım.*/
+}
+
+input[type="submit"]:hover { 
+  background-color: #0097a7;  /*Fare butonun üzerine gelince renk değiştirmesi için hover içinde renk ayarladım.*/
+  transform: scale(1.05);
+}
+input[type="reset"] {
+  padding: 14px 36px;
+  font-size: 18px;
+  border-radius: 8px;
+  margin-left: 10px;
+  border: none;
+  background-color: #f8675a; 
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="reset"]:hover {
+  background-color: #d32f2f;
+  transform: scale(1.05);
+}
+
+.h-iletisim-resim{
+ 
+ 
+ width: 100%;
+ height: 1300px;
+ filter: blur(2px);
+ 
+}
+
+
+.h-harita {
+ position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translateY(-50%);
+  width: 500px;
+  height: 350px;
+  border: 3px solid #00bcd4;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(255,255,255,0.2);
+  z-index: 2;
+  margin-top: 700px;
+  margin-left: 0;
+}
+
+.h-iletisim-harita-yazı{
+    position: absolute;          
+    z-index: 3;       
+    font-size: 25px;           
+    color: #ffffff;
+    word-spacing: 5px;    
+    top: 50%;   
+    background: rgba(48, 170, 215, 0.15);
+    padding: 15px;
+    border-radius: 10px;
+    left: 10%;    
+    margin-top: 530px;   
+    margin-left: 680px;     
+    transform: translateY(-50); 
+    font-style: italic;
+    text-shadow:
+    0 0 2px #000,
+    0 0 4px #000,
+    0 0 6px #000;
+    line-height: 40px;
+    margin-right: 100px;
+}
+
+.h-body-hakkımda {
+  background-image: url("görseller/airship-7377813.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background: linear-gradient();
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.h-hakkımızda-yazı{
+    
+    color: #ffffff;
+    margin-left: 400px;
+    margin-right: 400px;
+    font-size: 22px;
+    line-height: 28px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 15px;
+     text-shadow:
+    0 0 2px #000,
+    0 0 4px #000,
+    0 0 6px #000;
+    border: solid#424290 3px;
+    margin-bottom: 50px;
+}
+
+.h-hakkımızda-yazı1{
+     border: solid#424290 3px;
+    color: #ffffff;
+    margin-left: 400px;
+    margin-right: 400px;
+    font-size: 25px;
+    text-align: center;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 15px;
+     text-shadow:
+    0 0 2px #000,
+    0 0 4px #000,
+    0 0 6px #000;
+}
+
+
+.h-ana-sayfa-baslıklar {
+    display: flex;
+    justify-content: center;
+    margin-top: 250px;
+}
+
+.h-kutucuklar {
+    width: 85%;
+    max-width: 1100px;
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.h-kutu {
+    display: flex;
+    background: #b8c0d5;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+}
+
+.h-kutucuklar .h-haber-resim {
+    width: 280px;
+    min-height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.h-resim-boyut{
+    width: 300px;
+    height: 160px;
+    border-radius: 15px;
+}
+
+.h-haber-icerik {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.h-haber-baslik {
+    font-size: 34px;
+    font-weight: bold;
+    color: #0e2129;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.h-haber-baslik:hover {
+    text-decoration: underline;  /*Hocam baslığın üzerine gelince başlığın altı çizili olması için underline kullandım.*/
+}
+
+.h-haber-icerik p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #000000;
+    margin: 0;
+}
+
+.h-haber-sayfası{
+    color: #000000;
+    background-color: #9b98df;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 250px;
+    margin-right: 250px;
+    
+}
+
+.h-tablo{
+   margin-left: 250px;
+    width: 1000px;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e0f7fa; 
+    background: rgba(10, 25, 47, 0.65); 
+    border: 1px solid rgba(0, 188, 212, 0.4);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(196, 220, 233, 0.25); /* Hocam tablo gölgesi için box-shadow kullandım*/
+    margin-bottom: 80px;
+}
+
+.h-tablo thead{
+    background: rgba(128, 164, 169, 0.35);
+}
+
+.h-tablo th{
+    padding: 16px;
+    text-align: left;
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.h-tablo td{
+    padding: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    
+}
+
+.h-tablo tbody tr:nth-child(odd){
+    background: rgba(0, 150, 199, 0.15);
+}
+
+.h-tablo caption{
+     font-family: 'Segoe UI', sans-serif;
+    color: #e0f7fa; 
+    border-radius: 14px;
+     background: rgba(10, 25, 47, 0.65);
+      font-size: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: bold;
+    line-height: 40px;
+}
+.h-tablo a{
+     text-decoration: none;   /*Hocam altındaki çizgiyi kaldırmak için text-decoration none kullandım */
+     color: inherit;  
+}
+.h-tablo a:hover{
+    color: #7474de; /* Sadece etiketin üzerine gelince renk değiştirmesi için renk verdim.*/
+}
+
+.h-video-baslık{
+    background: rgba(155, 179, 214, 0.65);
+   margin: 50px auto;
+   width: 900px;
+   padding: 20px;
+   border-radius: 15px;
+}
+
+.h-video{
+    width: 700px;
+    margin: 50px auto;
+    height: 400px;
+
+}
+
+.h-video iframe{
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+
+.h-ana-kapsayici {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    margin-top: 50px;
+}
+
+
+.h-form-alani {
+    background: rgba(48, 170, 215, 0.50);
+    padding: 30px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.h-giris-formu input, .h-kayit-formu input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+.h-buton {
+    width: 100%;
+    padding: 12px;
+    background-color:#191970;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.h-buton:hover {
+    
+    background-color: #333;
+}
+.h-admin-icerik { margin-top: 30px; }
+.h-admin-icerik h2 { text-align: center; 
+    margin-bottom: 20px; 
+color: #e0f7fa; 
+    text-shadow: 0 0 5px #00bcd4; 
+    font-family: 'Segoe UI', sans-serif; }
+.h-admin-form-ekle { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    color: #e0f7fa;
+    background: #3e5479; 
+    padding: 20px; 
+    border-radius: 8px;
+    width: 100%; 
+    box-sizing: border-box; 
+}
+.h-admin-form-ekle input::placeholder {
+    color: #afc5e2;        
+    font-size: 15px;      
+    font-style: italic;   
+    opacity: 1;           
+}
+
+
+.h-admin-form-ekle input { 
+    flex: 1 1 150px; 
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #2d3e5a;
+    background: #2a3b57;
+    color: white;
+}
+
+
+
+.h-admin-tablo { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+    background: #3a4f71; 
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+
+.h-admin-tablo th, .h-admin-tablo td { 
+    padding: 12px; 
+    color: #e0f7fa; 
+    font-size: 20px; 
+    border: 1px solid #1a2a44; 
+}
+
+
+.h-admin-tablo th {
+    background-color: #2a3a5a;
+}
+
+.h-admin-tablo input { 
+    width: 90%; 
+    background: transparent; 
+    border: 1px solid #5a75a4; 
+    color: white; 
+    font-size: 15px; 
+    padding: 6px; 
+    border-radius: 4px;
+}
+.h-btn-ekle { 
+    background: #325fb3; 
+    color: white; border:
+     none; padding: 8px 15px; 
+     cursor: pointer;
+    border-radius: 4px; }
+.h-btn-guncelle { 
+    background: #325fb3; 
+    color: white; border: none; 
+    padding: 6px 10px;
+     cursor: pointer;
+    border-radius: 4px; }
+.h-btn-sil { background: #8d3e3e; 
+    color: white; 
+    border: none;
+    border-radius: 4px;
+     padding: 6px 10px; 
+     cursor: pointer; }

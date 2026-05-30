@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKKK | Hakkımızda</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+</head>
+<body class="h-body-hakkımda">
+  <div class="h-üst-menu">
+   <ul>
+       
+        <li> <a href="/" ><i class="fa-solid fa-house"></i>Ana Sayfa</a></li>
+        <li>
+            <a href="/hakkimizda"><i class="fa-solid fa-book"></i>Hakkımızda</a>
+            <div class="h-menu">
+          <ul>
+            <li><a href="/hakkimizda#h-hakkimizda">Hakkımızda</a></li>
+            <li><a href="/hakkimizda#h-tarih">Tarih</a></li>
+          </ul>
+          </div>
+        </li>
+        
+        <li><a href="/iletisim"><i class="fa-solid fa-headset"></i>İletişim</a></li>
+   <li> <a href="/urunlistesi"><i class="fa-solid fa-book-open"></i>Kitap Listesi</a></li>
+<% if (kullanici) { %>
+        <li><a href="/logout">Çıkış Yap (<%= kullanici.isim %>)</a></li>
+    <% } else { %>
+        
+        <li><a href="/kayitol">Kayıt Ol/Giriş Yap</a></li>
+    <% } %>
+  </ul>
+        </div>
+<br><br><br>
+<h1 class="h-hakkımızda-yazı1" id="h-hakkimizda">HAKKIMIZDA </h1>
+<p class="h-hakkımızda-yazı">
+  Bilimkurgu Kulübü (kısa adı BKK), merkezi İstanbul’da bulunan bir sivil toplum kuruluşudur. 8 Ekim 1999’da İsmail Yamanol önderliğinde kurulmuştur.
+Türk bilimkurgu edebiyatından yetkin isimlerin de bulunduğu geniş kadromuzla, resmi internet sitemiz ve sosyal paylaşım platformlarımız üzerinden etkin bir yayın politikası gütmeye gayret sarf ediyoruz. Resmi internet sitemizde, bilimkurgu yapıtlarına yönelik tanıtım ve inceleme yazılarının yanı sıra türün tanınmış isimleriyle gerçekleştirilmiş röportajlara da yer veriyoruz.
+<br>Uygarlığımızın gelişim sürecine bakılacak olursa, insan soyut düşünce yeteneğine sahip olduğu günden beri düşlemekte, merak etmekte, araştırmakta ve neden-sonuç ilişkisi kurmaktadır. <br>Bu yeteneklere sahip bir türün erken tarihinde bile bilimkurgusal yaratılara rastlamak doğaldır. Geniş ve kapsamlı bir bilimkurgu tarihi ortaya koyabilmeyi, bu tarihi doğru şekilde yorumlayabilmeyi, bilimkurgu eserlerini derinlemesine inceleyebilmeyi ve türün yerli takipçilerini dünyadaki gelişim ve eğilimlerden haberdar edebilmeyi önemsiyoruz.</p>
+
+<h1 class="h-hakkımızda-yazı1" id="h-tarih">TARİH</h1>
+<p class="h-hakkımızda-yazı" >Bilimkurgu Kulübü, köken itibariyle 90’lı yılların sonlarına kadar uzanan bir öğrenci topluluğu olarak ortaya çıkar. Düzenli buluşmalar tertipleyen topluluk, Türkiye’de bilimkurguya olan ilginin azlığı nedeniyle İsmail Yamanol önderliğinde bir oluşum kurma kararı alır. <br> 8 Ekim 1999’da kurulan Bilimkurgu Kulübü, ilk dönemlerinde daha çok üniversiteler arası bir fikir topluluğu olarak varlık gösterir. “Kurgusal Evren” adlı fotokopi fanzin, Bilimkurgu Kulübü’nün bu dönemde çıkardığı yayınlar arasındadır.
+<br>Ancak kuruluş amacını gerçekleştirebilmek üzere çok daha geniş kitlelere yayılma gereği duyan kulüp yönetimi, 2004 yılında “Burada Gelecek Var!” sloganıyla yeni bir yapılanma içine girer. Özellikle Bilimkurgu Kulübü’nün internet üzerindeki etkinliği bu karardan sonra artışa geçer. Geniş yazar kadrosunda birbirinden önemli isimleri barındıran Bilimkurgu Kulübü, günümüzde binlerce kişi tarafından takip edilen ve güçlü nüfuzuyla yerli bilimkurgu hareketine yön verebilen bir platforma dönüşmüştür.
+<br>Bilimkurgu alanında çok geniş yelpazeli bir fikir ve paylaşım platformu olarak hayat bulan Bilimkurgu Kulübü, Türkiye’de bilimkurgunun gelişip yaygınlaşmasına destek olmayı amaçlamaktadır. Bu amaç doğrultusunda, Türk halkına bilimkurgu kültürünü tanıtmak için çalışmaktadır. Aynı zamanda bilim ile bilimkurgu arasında ciddi bir ilgileşim olduğu düşüncesinden hareketle, bilim ve teknoloji alanındaki yenilikleri bilimkurgu süzgecinden geçirerek kamuoyuna ulaştırmaya ve son gelişmeler ışığında belli bir bilimkurgusal perspektif oluşturmaya da özen göstermektedir. Bu bağlamda, yerli bilimkurgu üretimine zemin hazırlayacak koşul ve olanakların tahsisi konusunda yenilikçi fikirler üretmektedir.</p>
+
+
+
+
+
+</body>
+</html>
